@@ -1,0 +1,17 @@
+__pycache__/
+.venv/
+node_modules/
+.idea/
+.vscode/
+*.exe
+*.py[cod]
+*.zip
+*.rar
+*.7z
+*.tar*
+~$*
+.env*
+*.key
+*.pem
+Thumbs.db
+.DS_Store
