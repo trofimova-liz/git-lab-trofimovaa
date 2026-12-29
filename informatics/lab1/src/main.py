@@ -8,3 +8,7 @@ def convert(n, base):
         value, remainder = divmod(value, base)
         digits = "0123456789ABCDEF"[remainder] + digits
     return ("-" if n < 0 else "") + (digits or "0")
+
+
+if __name__ == "__main__":
+    print(convert(42, 2))
